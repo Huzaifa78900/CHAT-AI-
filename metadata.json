@@ -1,0 +1,6 @@
+{
+  "name": "Aura AI Voice Assistant",
+  "description": "A premium, futuristic voice-enabled AI assistant featuring natural speech-to-text input, expressive text-to-speech output, animated particle waveforms, theme controls, keyboard shortcuts, and full chat exports.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["voice", "chat"]
+}
